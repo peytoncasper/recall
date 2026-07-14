@@ -1,0 +1,22 @@
+.DS_Store
+/.build/
+/.swiftpm/
+/DerivedData/
+*.xcarchive
+*.xcuserstate
+xcuserdata/
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+
+# Local release output
+/dist/
+*.dmg
+*.pkg
+*.zip
