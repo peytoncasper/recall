@@ -50,7 +50,7 @@ rm -f "$ARTIFACT"
 ditto -c -k --sequesterRsrc --keepParent "$APP" "$ARTIFACT"
 (
     cd "$DIST"
-    shasum -a 256 "${ARTIFACT:t}" > "${CHECKSUM:t}"
+    LC_ALL=C LANG=C shasum -a 256 "${ARTIFACT:t}" > "${CHECKSUM:t}"
 )
 
 echo "$ARTIFACT"
