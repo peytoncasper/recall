@@ -1,5 +1,7 @@
 # Recall
 
+[![CI](https://github.com/peytoncasper/recall/actions/workflows/ci.yml/badge.svg)](https://github.com/peytoncasper/recall/actions/workflows/ci.yml)
+
 Recall is a native macOS menu bar app and command-line tool for finding and resuming previous Codex and Claude Code conversations using natural-language queries.
 
 It incrementally indexes local transcript files with SQLite FTS5 and BM25. The direct build gives the configured coding harness a small set of local leads, then lets it perform a bounded read-only search of both history stores when needed. The sandboxed build keeps ranking entirely on-device. Neither build requires a separate API key.
@@ -24,7 +26,7 @@ Recall is an independent project and is not affiliated with, endorsed by, or spo
 
 ## Install
 
-Download the notarized macOS ZIP from the repository's GitHub Releases page, extract `Recall.app`, and move it to `/Applications`. Recall is a menu bar app, so it does not open a Dock window.
+Download the notarized macOS ZIP from [GitHub Releases](https://github.com/peytoncasper/recall/releases/latest), extract `Recall.app`, and move it to `/Applications`. Recall is a menu bar app, so it does not open a Dock window.
 
 The direct download requires Codex, Claude Code, or both to be installed and authenticated. The app can install the matching global `recall` CLI from Settings.
 

@@ -4,6 +4,8 @@ All notable changes to Recall will be documented in this file.
 
 ## Unreleased
 
+## 0.1.0 - 2026-07-13
+
 ### Added
 
 - Native macOS menu bar search experience.
